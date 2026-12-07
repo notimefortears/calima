@@ -110,13 +110,13 @@ coeffs = recon.coefficients(wfs.slopes(phase, "diffractive", photons=1000))
 
 ```mermaid
 flowchart LR
-    W[Weather station<br/>wind, dT/dz, jet stream] --> A[atmosphere.py<br/>Cn²(h), wind(h)]
-    A -->|r0, θ0, τ0 truth| P[phase_screen.py<br/>FFT + subharmonics<br/>frozen flow]
-    P --> D[dimm.py<br/>differential tilt]
-    P --> S[wfs.py<br/>Shack-Hartmann]
-    S --> R[reconstruct.py<br/>Zernike modal LSQ]
-    S --> V[wind.py<br/>slope cross-correlation]
-    D --> O[pipeline.py<br/>CSV + figures]
+    W["Weather station<br/>wind, dT/dz, jet stream"] --> A["atmosphere.py<br/>Cn²(h), wind(h)"]
+    A -->|"r0, θ0, τ0 truth"| P["phase_screen.py<br/>FFT + subharmonics<br/>frozen flow"]
+    P --> D["dimm.py<br/>differential tilt"]
+    P --> S["wfs.py<br/>Shack-Hartmann"]
+    S --> R["reconstruct.py<br/>Zernike modal LSQ"]
+    S --> V["wind.py<br/>slope cross-correlation"]
+    D --> O["pipeline.py<br/>CSV + figures"]
     V --> O
     A --> O
 ```
